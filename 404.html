@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wend</title></head>
+<body><p><a href="/wend-book/">Wend · Book cover</a></p><script>
+(function () {
+  var path = location.pathname;
+  if (/^\/wend-book\/epilogue(?:\/[0-9]+)?\/?$/.test(path)) {
+    var page = path.match(/\/([0-9]+)\/?$/);
+    location.replace("/wend-book/#/epilogue/" + (page ? page[1] : "1") + location.search);
+  }
+})();
+</script></body></html>

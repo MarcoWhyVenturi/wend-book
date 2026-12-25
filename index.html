@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#131510">
+<link rel="icon" href="./wend-icon.svg?v=15" type="image/svg+xml">
+<title>Вэнд: эпоха сражений и королей</title>
+<meta name="description" content="После второй Смуты корона Объединения обрела новую хозяйку. Иллюстрированная хроника мира Вэнда, автор Marco Venturi.">
+<link rel="stylesheet" href="./home-v9/home.css?v=lore-polish-1">
+<script src="./home-v9/home.js?v=lore-polish-1" defer></script>
+<link rel="stylesheet" href="./royal-ui/home.css?v=32">
+</head>
+<body data-music="./edition-v8/audio/reading-theme-v9.wav" data-fire="./home-v9/torch-fire.wav">
+<main class="atlas">
+ <div class="map" aria-hidden="true"></div>
+ <div class="light light-l" aria-hidden="true"></div><div class="light light-r" aria-hidden="true"></div>
+ <div class="torchscape" aria-hidden="true"><img src="./home-v9/torches-v32.webp" alt=""></div>
+ <div class="torch-cut torch-l" aria-hidden="true"><img src="./home-v9/torches-v32.webp" alt=""></div><div class="torch-cut torch-r" aria-hidden="true"><img src="./home-v9/torches-v32.webp" alt=""></div>
+ <div class="sparks ember-l" aria-hidden="true"><i></i><i></i><i></i></div><div class="sparks ember-r" aria-hidden="true"><i></i><i></i><i></i></div>
+ <svg class="glyphs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="icon-music" viewBox="0 0 24 24"><path d="M9 17V5l10-2v12M9 17c0 1.5-1.5 2.8-3.4 2.8s-3.1-1-3.1-2.2 1.5-2.5 3.4-2.5S9 15.8 9 17Zm10-2c0 1.5-1.6 2.8-3.5 2.8s-3-1-3-2.2 1.5-2.5 3.4-2.5S19 13.8 19 15ZM9 8l10-2"/></symbol><symbol id="icon-fire" viewBox="0 0 24 24"><path d="M12 2c1.4 5.6 6.8 6.5 6.8 12.7a6.8 6.8 0 0 1-13.6 0c0-3.4 2.1-5.5 3.6-7.3-.1 2.9 1 3.5 1.4 3.7C12.4 9.6 13 6.1 12 2Z"/><path d="M12.5 13c-1 2.2-2.9 3-2.9 5a2.4 2.4 0 0 0 4.8 0c0-1.6-.9-3.1-1.9-5Z"/></symbol><symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 6.4C9.8 3.6 6.6 3.4 3 4.5v13c3.6-.9 6.6-.7 9 2 2.4-2.7 5.4-2.9 9-2v-13c-3.6-1.1-6.8-.9-9 1.9Zm0 0v13"/></symbol></svg>
+ <nav class="languages" id="languages" aria-label="Язык">
+   <button type="button" lang="ru" data-lang="ru" aria-label="Русский" aria-pressed="true">RU</button><button type="button" lang="uk" data-lang="uk" aria-label="Українська" aria-pressed="false">UK</button><button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+ </nav>
+ <section class="audio-controls" id="audio-controls" aria-label="Звук">
+   <button class="sound" data-track="music" type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><use href="#icon-music"></use></svg><span id="music-label">Музыка</span></button>
+   <button class="sound" data-track="fire" type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><use href="#icon-fire"></use></svg><span id="fire-label">Факелы</span></button>
+   <label class="volume" for="music-volume"><span id="volume-label">Громкость</span><input type="range" id="music-volume" min="0" max="100" value="40"></label>
+ </section>
+ <section class="hero" aria-labelledby="title">
+    <h1 id="title"><img class="wordmark" src="./home-v9/wordmark.webp" alt="Вэнд"><span id="title-text" hidden>Вэнд</span></h1>
+    <div class="subtitle-wrap"><span aria-hidden="true">◆</span><p id="subtitle">Эпоха сражений и королей</p><span aria-hidden="true">◆</span></div>
+    <p class="chronicle" id="chronicle">Иллюстрированная хроника</p>
+    <p class="hook" id="hook">После второй Смуты корона Объединения обрела новую хозяйку. Но в мире, где память лжет, а боги ищут новые тела, даже мир может стать началом войны.</p>
+    <a class="cta" id="read" href="./edition-v8/reader.html?v=33"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-book"></use></svg><span id="read-label">Читать книгу</span></a>
+    <p class="byline" id="byline">Автор Marco Venturi</p>
+ </section>
+ <button id="audio-start" class="audio-start" type="button" hidden>Нажми, чтобы включить звук</button>
+</main>
+</body></html>
+

@@ -1,0 +1,30 @@
+name: Reader integrity
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out code and small manifest files
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            edition-v8/manifest.json
+            edition-v8/manifest.js
+            edition-v8/reader.css
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s tools -v
+      - name: Validate the checked-out reader revision
+        run: python3 tools/check_reader.py --git-ref HEAD

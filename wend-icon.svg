@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+ <linearGradient id="trim" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff0af"/><stop offset=".34" stop-color="#fac770"/><stop offset=".63" stop-color="#8e4e23"/><stop offset=".86" stop-color="#e6a650"/><stop offset="1" stop-color="#f4cb77"/></linearGradient>
+ <linearGradient id="plate" x2=".94" y2="1"><stop stop-color="#3e586a"/><stop offset=".52" stop-color="#1f2c38"/><stop offset="1" stop-color="#10151b"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff5c4"/><stop offset=".46" stop-color="#f9d485"/><stop offset="1" stop-color="#c47b32"/></linearGradient>
+</defs>
+<path fill="#0d1018" d="M4 12 32 3l28 9v22c0 13-12 21-28 29C16 55 4 47 4 34Z"/>
+<path fill="url(#plate)" stroke="url(#trim)" stroke-width="3.5" stroke-linejoin="round" d="M7 14 32 6l25 8v19c0 12-10 19-25 27C17 52 7 45 7 33Z"/>
+<path fill="none" stroke="#e7b36d" stroke-opacity=".41" d="m12 17 20-6 20 6v15c0 9-8 16-20 23-12-7-20-14-20-23Z"/>
+<path d="m19 18 7.3 4.4 5.7-9 5.7 9L45 18l-3.7 12H22.7Z" fill="url(#gold)" stroke="#402a1c" stroke-width="1.35" stroke-linejoin="round"/>
+<path d="M32 36c-5.6-5-11.9-5.5-18-3.6v12.5c6.4-1.7 12.8-.5 18 4.1 5.2-4.6 11.6-5.8 18-4.1V32.4C43.9 30.5 37.6 31 32 36Z" fill="url(#gold)" stroke="#4a311d" stroke-width="1.2"/>
+<path d="M32 36.7v10.7m-13.1-10.5c3.1-.4 6.1.4 8.3 2m-8.3 2c3-.3 5.8.4 8.2 1.9m18-5.9c-3.1-.4-6.1.4-8.3 2m8.3 2c-3-.3-5.8.4-8.2 1.9" fill="none" stroke="#53321d" stroke-width="1.75" stroke-linecap="round"/>
+<path fill="#fff2c1" d="m32 18 2.6 4.2L32 26.5l-2.6-4.3Z"/>
+</svg>

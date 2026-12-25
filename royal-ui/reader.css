@@ -1,0 +1,95 @@
+/* Wend / blackened gold. Ornament sprites are presentation only.
+   Reading surface, navigation DOM, page-turn canvas and accessibility semantics are unchanged. */
+:root{--pale:#ffe3a1;--focus:#fff1af;--royal-ink:#ffe2a0}
+.token,.token:is(:hover,[aria-current=true],[aria-pressed=true]){
+  background-color:transparent;background-image:url('token-dark.webp');background-repeat:no-repeat;background-position:center;background-size:100% 100%;
+  color:var(--royal-ink);border:0;box-shadow:none;border-radius:9px;text-shadow:0 1px 3px #000,0 1px 1px #150904;font-size:.94rem;letter-spacing:.025em;min-width:44px;min-height:44px;transition:filter .15s ease;
+}
+.token::before{display:none}
+.token:is([aria-current=true],[aria-pressed=true]){background-image:url('token-ruby.webp');color:#fff0c4}
+.token:hover:not([aria-disabled=true]){filter:brightness(1.16)}
+.token:active:not([aria-disabled=true]){filter:brightness(.92)}
+.token:focus-visible,.folio:focus-within,.volume-knob summary:focus-visible{outline:2px solid #fff2b9;outline-offset:2px}
+.token:is(#music,#effects)[aria-pressed=true]::after{display:none}
+.token svg{width:1.31rem;height:1.31rem;stroke-width:1.7}
+.seal,.round{border-radius:8px}
+.desk-top{top:max(2px,env(safe-area-inset-top));left:max(9px,env(safe-area-inset-left));right:max(9px,env(safe-area-inset-right));align-items:flex-start}
+.map-tabs,.audio{position:relative;isolation:isolate;gap:3px}
+.map-tabs::before,.audio::before{content:"";position:absolute;inset:0;z-index:-1;background:url('rail-long.webp') center/100% 100% no-repeat;pointer-events:none}
+.audio::before{background-image:url('rail-short.webp')}
+.map-tabs{padding:22px 32px 12px}.audio{padding:20px 30px 11px}
+.map-tabs .token,.audio .token{width:52px;height:44px;min-width:44px;min-height:44px;padding:0}
+.languages{gap:3px}
+#music,#effects{background-size:100% 100%}
+.volume-panel{color:#ffe5b4;border:1px solid #bd8c45;background:linear-gradient(155deg,#352415,#120e0b);box-shadow:0 4px 15px #000d;border-radius:6px}
+.volume-panel input{accent-color:#ba853d}
+body:not(.zoomed) .desk-bottom{--turn-inset:clamp(35px,calc(50vw - var(--turn-plate)*.418),42vw);bottom:max(18px,env(safe-area-inset-bottom))}
+body:not(.zoomed) .pagination>.arrow,body:not(.zoomed) .pagination>.arrow:not([aria-disabled=true]):is(:hover,:focus-visible){
+ width:clamp(57px,6vw,88px);height:clamp(48px,5vw,72px);background:url('arrow-left.webp') center/100% 100% no-repeat;border:0;box-shadow:none;border-radius:7px;
+}
+body:not(.zoomed) .pagination>#after,body:not(.zoomed) .pagination>#after:not([aria-disabled=true]):is(:hover,:focus-visible){background-image:url('arrow-right.webp')}
+body:not(.zoomed) .pagination>#before svg{transform:translateX(5%)}
+body:not(.zoomed) .pagination>#after svg{transform:translateX(-5%)}
+body:not(.zoomed) .pagination>.arrow svg{width:1.3rem;height:1.3rem;stroke-width:2}
+.arrow[aria-disabled=true]{opacity:.55}
+body:not(.zoomed) .folio{background:none;font-size:1rem;min-width:278px;min-height:46px;gap:.45rem;position:relative;isolation:isolate}
+body:not(.zoomed) .folio::before{display:block;content:"";position:absolute;inset:-34px -51px -13px;border:0;background:url('folio.webp') center/100% 100% no-repeat;pointer-events:none;z-index:-1}
+.folio select{z-index:2;cursor:pointer}.caret{width:.37rem;height:.37rem;border-width:1.5px;color:#ffd68b}
+body.zoomed #viewport{top:max(3.75rem,env(safe-area-inset-top));bottom:max(7.1rem,env(safe-area-inset-bottom))}
+body.zoomed .desk-top{top:max(.43rem,env(safe-area-inset-top));left:max(.25rem,env(safe-area-inset-left));right:max(.25rem,env(safe-area-inset-right))}
+body.zoomed .map-tabs,body.zoomed .audio{padding:0;gap:3px}
+body.zoomed .map-tabs::before,body.zoomed .audio::before{display:none}
+body.zoomed .map-tabs .token,body.zoomed .audio .token{width:44px;height:44px;min-width:44px;min-height:44px;font-size:.82rem}
+body.zoomed .desk-bottom{gap:5px;bottom:max(.44rem,env(safe-area-inset-bottom))}
+body.zoomed .leaf-picker .token{min-height:44px;padding:0 .7rem;font-size:.85rem}
+body.zoomed .pagination .token{min-height:44px}
+body.zoomed .folio{min-width:176px;font-size:.82rem;gap:.3rem;padding:0 .5rem}
+body.zoomed .pagination>.arrow{width:48px;height:44px;border-radius:7px}
+body.zoomed #status{bottom:7.2rem}
+@media(max-width:360px){
+ body.zoomed .desk-top{left:2px;right:2px}.map-tabs,.languages,.audio,body.zoomed .map-tabs,body.zoomed .audio{gap:1px}
+ body.zoomed .folio{min-width:164px;font-size:.75rem}
+ body.zoomed .leaf-picker .token{font-size:.78rem}
+}
+@media(max-height:520px) and (orientation:landscape){
+ body.zoomed #viewport{top:3.6rem;bottom:6.5rem}
+ body.zoomed .desk-bottom{bottom:.25rem;gap:3px}
+}
+@media(prefers-reduced-motion:reduce){.token{transition:none}}
+body.zoomed .leaf-picker .token,body.zoomed .folio{background-image:url('token-dark-wide.webp')}
+body.zoomed .leaf-picker .token[aria-pressed=true]{background-image:url('token-ruby-wide.webp')}
+body.zoomed .leaf-picker .token[aria-current=true]{background-image:url('token-ruby-wide.webp')}
+/* Final QA: roomier labels and rail proportions close to the approved artwork. */
+body:not(.zoomed) .map-tabs .token{width:60px}
+body:not(.zoomed) .audio .token{width:62px}
+body:not(.zoomed) .map-tabs{padding-inline:39px}
+body:not(.zoomed) .audio{padding-inline:36px}
+body.zoomed .leaf-picker .token{min-width:103px}
+body.zoomed .folio{min-width:min(224px,calc(100vw - 118px));font-size:.81rem}
+@media(max-width:360px){body.zoomed .folio{font-size:.76rem}}
+
+/* v32: preserve the generated ornamental sprites through every interactive state. */
+.token,.token:hover:not([aria-disabled=true]){
+  filter:none;transition:filter 145ms ease,color 145ms ease,text-shadow 145ms ease;
+}
+@media (hover:hover) and (pointer:fine){
+ .token:hover:not([aria-disabled=true]){
+   filter:brightness(1.045) drop-shadow(0 0 4px rgba(230,155,68,.38));
+   color:#fff1c9;text-shadow:0 1px 2px #000,0 0 5px #db955956;
+ }
+}
+.token:active:not([aria-disabled=true]){
+  filter:brightness(.95) drop-shadow(0 0 2px rgba(222,141,53,.2));
+}
+.token:focus-visible,.volume-knob summary:focus-visible{outline:2px solid #fff2ba;outline-offset:3px}
+.folio:focus-within{outline:none}
+.folio:has(select:focus-visible){outline:2px solid #fff2ba;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.token{transition:none}}
+
+/* v33: center the lettering in the existing cartouche, never move the frame. */
+.folio #location{transform:translateY(-4px)}
+.folio .caret{transform:translateY(-4px) rotate(45deg) translateY(-2px)}
+/* A cold spread is acknowledged immediately without changing the old image or its number. */
+.desk[data-reading-load] .pagination .arrow{cursor:wait;filter:brightness(.96)}
+#status[data-reading-load]{bottom:6.55rem;z-index:3}
+body.zoomed #status[data-reading-load]{bottom:7.35rem}

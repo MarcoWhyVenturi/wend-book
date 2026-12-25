@@ -1,0 +1,91 @@
+/* Shared royal blackened-gold interface. Actual landing content and interactions remain intact. */
+.languages,.audio-controls{isolation:isolate}
+.languages button,.sound,.audio-start,.volume{
+ background:transparent url('token-dark.webp') center/100% 100% no-repeat;color:#ffe7b3;border:0;box-shadow:none;border-radius:7px;text-shadow:0 1px 2px #000,0 1px 3px #000;
+}
+.languages button[aria-pressed=true],.sound[aria-pressed=true]{background:transparent url('token-ruby.webp') center/100% 100% no-repeat;color:#fff3ca}
+.languages button:hover,.sound:hover,.audio-start:hover{background-color:transparent;filter:brightness(1.18)}
+.languages button:focus-visible,.sound:focus-visible,.audio-start:focus-visible,.cta:focus-visible{outline:2px solid #fff3b4;outline-offset:3px}
+.languages button,.sound{min-width:44px;min-height:44px;letter-spacing:.03em}
+.volume{min-height:44px;padding:5px 12px}.volume input{accent-color:#c7984e}
+.cta,.cta:hover,.cta:active{
+ background:transparent url('cta.webp') center/100% 100% no-repeat;box-shadow:none;border:0;
+ min-height:100px;height:100px;width:clamp(290px,32vw,390px);min-width:0;padding:38px 44px 12px;display:inline-grid;grid-template-columns:1fr;align-items:center;justify-items:center;
+ margin-top:clamp(12px,2vh,30px);color:#ffe4a7;letter-spacing:.015em;line-height:1.1;font-size:clamp(20px,2.45vw,28px);text-shadow:0 1px 3px #000;transition:filter .18s ease,transform .18s ease;
+}
+.cta::before,.cta::after{display:none}
+.cta svg{display:none}#read-label{white-space:nowrap}
+.cta:hover{filter:brightness(1.14)}.cta:active{transform:translateY(1px);filter:brightness(.94)}
+.byline{margin-top:2px}
+@media(min-aspect-ratio:7/9) and (min-height:650px){
+ .languages{padding:16px 29px 8px;top:2%;left:2.4%;gap:3px}
+ .audio-controls{top:2%;right:2.4%;padding:17px 28px 9px;gap:3px}
+ .languages::before,.audio-controls::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('rail-short.webp') center/100% 100% no-repeat}
+ .audio-controls::before{background-image:url('rail-long.webp')}
+ .hero{top:21%}
+}
+@media(max-aspect-ratio:7/9){
+ .cta,.cta:hover,.cta:active{min-height:85px;height:85px;width:290px;padding:24px 36px 10px;font-size:22px;margin-top:10px}
+ .byline{margin-top:1px}
+ .audio-controls{top:max(calc(env(safe-area-inset-top) + 54px),10%)}
+ .volume{min-width:93px;padding-inline:7px}
+ .languages button,.sound{padding-inline:9px}
+}
+@media(max-height:690px) and (max-aspect-ratio:7/9){
+ .cta,.cta:hover,.cta:active{height:72px;min-height:72px;font-size:19px;width:250px;padding:20px 30px 8px;margin-top:8px}
+}
+@media(max-height:490px) and (min-aspect-ratio:7/9){
+ .cta,.cta:hover,.cta:active{min-height:54px;height:54px;width:210px;font-size:16px;padding:16px 25px 6px;margin-top:4px}
+ .languages button,.sound,.volume{min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){.cta{transition:none}.cta:active{transform:none}}
+.sound,.volume,.audio-start{background-image:url('token-dark-wide.webp')}
+.sound[aria-pressed=true]{background-image:url('token-ruby-wide.webp')}
+/* Optical centering: keep the royal plaque and hit target exactly in place. */
+#read-label{transform:translateY(-4px)}
+
+/* v32: light catches the existing embossed metal; no frame swap, layout jump or flat hover fill. */
+.languages button,.sound,.audio-start,.volume,.cta,
+.languages button:hover,.sound:hover,.audio-start:hover,.volume:hover,.cta:hover{
+  background-color:transparent;
+  filter:none;
+  transition:filter 145ms ease,color 145ms ease,text-shadow 145ms ease;
+}
+.cta:active{transform:none}
+@media (hover:hover) and (pointer:fine) {
+  .languages button:hover,.sound:hover,.audio-start:hover,.volume:hover,.cta:hover{
+    filter:brightness(1.045) drop-shadow(0 0 4px rgba(230,155,68,.38));
+    color:#fff1c9;
+    text-shadow:0 1px 2px #000,0 0 5px #db955956;
+  }
+}
+.languages button:active,.sound:active,.audio-start:active,.cta:active{
+  filter:brightness(.95) drop-shadow(0 0 2px rgba(222,141,53,.2));
+  transform:none;
+}
+/* Visible keyboard focus, not the mouse hover decoration. */
+.languages button:focus-visible,.sound:focus-visible,.audio-start:focus-visible,.cta:focus-visible,.volume input:focus-visible{
+  outline:2px solid #fff2ba;outline-offset:3px;
+}
+@media (prefers-reduced-motion:reduce){
+  .languages button,.sound,.audio-start,.volume,.cta{transition:none}
+}
+
+@media(prefers-reduced-motion:reduce){.torchscape img,.torch-cut img{content:url('../home-v9/torches-still-v32.webp')}}
+/* Original home.css uses a background shorthand on hover that erased the engraved
+   sprite before v32. Lock each sprite across pointer states, including selected ruby. */
+.languages button,.languages button:is(:hover,:active,:focus-visible){
+  background-image:url('token-dark.webp');
+  background-position:center;background-size:100% 100%;background-repeat:no-repeat;background-color:transparent;
+}
+.sound,.audio-start,.volume,
+.sound:is(:hover,:active,:focus-visible),.audio-start:is(:hover,:active,:focus-visible),.volume:is(:hover,:active,:focus-within){
+  background-image:url('token-dark-wide.webp');
+  background-position:center;background-size:100% 100%;background-repeat:no-repeat;background-color:transparent;
+}
+.languages button[aria-pressed=true],.languages button[aria-pressed=true]:is(:hover,:active,:focus-visible){
+  background-image:url('token-ruby.webp');background-color:transparent;
+}
+.sound[aria-pressed=true],.sound[aria-pressed=true]:is(:hover,:active,:focus-visible){
+  background-image:url('token-ruby-wide.webp');background-color:transparent;
+}
