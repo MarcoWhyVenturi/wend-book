@@ -89,3 +89,8 @@
 .sound[aria-pressed=true],.sound[aria-pressed=true]:is(:hover,:active,:focus-visible){
   background-image:url('token-ruby-wide.webp');background-color:transparent;
 }
+
+/* Optical center of the two wide audio tokens; the embossed plaques, hitboxes and volume remain fixed. */
+.audio-controls .sound:is([data-track="music"],[data-track="fire"]) > :is(svg,span) {
+  transform:translateY(-3px);
+}
