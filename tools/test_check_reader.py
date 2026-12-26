@@ -27,6 +27,31 @@ class IntegrityTests(unittest.TestCase):
     def test_valid_routes(self):
         self.assertEqual(len(route_assets(fixture())), 3)
 
+    def test_prologue_routes(self):
+        data = fixture()
+        data["prologue"] = True
+        for lang, rows in data["pages"].items():
+            row = copy.deepcopy(rows[0])
+            row["source"] = 0
+            row["file"] = f"spreads/{lang}/prologue.webp"
+            rows.insert(0, row)
+        self.assertEqual(len(route_assets(data)), 6)
+
+        broken = copy.deepcopy(data)
+        broken["pages"]["uk"].pop(0)
+        with self.assertRaises(Invalid):
+            route_assets(broken)
+
+        broken = copy.deepcopy(data)
+        broken["pages"]["en"].reverse()
+        with self.assertRaises(Invalid):
+            route_assets(broken)
+
+        broken = copy.deepcopy(data)
+        broken["prologue"] = "true"
+        with self.assertRaises(Invalid):
+            route_assets(broken)
+
     def test_missing_source(self):
         data = fixture()
         data["sourceTotal"] = 2

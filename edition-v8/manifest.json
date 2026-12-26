@@ -8,6 +8,32 @@
   "pages": {
     "ru": [
       {
+        "source": 0,
+        "part": 1,
+        "parts": 1,
+        "start": 0,
+        "end": 2,
+        "file": "spreads/ru/prologue-v34.webp",
+        "title": "Пролог. После Смуты",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "Женщина с ключом у разрушенного дома после второй Смуты",
+          "Жители восстанавливают город, плотник чинит дверь"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
+      },
+      {
         "source": 1,
         "part": 1,
         "parts": 3,
@@ -93,7 +119,7 @@
       {
         "source": 2,
         "part": 1,
-        "parts": 3,
+        "parts": 4,
         "start": 0,
         "end": 2,
         "file": "spreads/ru/02-v15-wash.webp",
@@ -119,7 +145,7 @@
       {
         "source": 2,
         "part": 2,
-        "parts": 3,
+        "parts": 4,
         "start": 2,
         "end": 4,
         "file": "spreads/ru/02-02-v15-wash.webp",
@@ -148,7 +174,7 @@
       {
         "source": 2,
         "part": 3,
-        "parts": 3,
+        "parts": 4,
         "start": 4,
         "end": 8,
         "file": "spreads/ru/02-03-lore-polish-v29.webp",
@@ -169,6 +195,32 @@
         "notes": [],
         "provisional": false,
         "plateRevision": 29
+      },
+      {
+        "source": 2,
+        "part": 4,
+        "parts": 4,
+        "start": 8,
+        "end": 10,
+        "file": "spreads/ru/decree-v34.webp",
+        "title": "Что взять с собой",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "Семья собирает вещи, оставляя место для деревянного коня",
+          "Родители с ребенком покидают город"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
       },
       {
         "source": 3,
@@ -848,7 +900,7 @@
       {
         "source": 12,
         "part": 1,
-        "parts": 3,
+        "parts": 4,
         "start": 0,
         "end": 8,
         "file": "spreads/ru/12-v15-wash.webp",
@@ -874,7 +926,7 @@
       {
         "source": 12,
         "part": 2,
-        "parts": 3,
+        "parts": 4,
         "start": 8,
         "end": 14,
         "file": "spreads/ru/12-02-lore-polish-v29.webp",
@@ -899,7 +951,7 @@
       {
         "source": 12,
         "part": 3,
-        "parts": 3,
+        "parts": 4,
         "start": 14,
         "end": 16,
         "file": "spreads/ru/12-03-lore-polish-v29.webp",
@@ -921,6 +973,32 @@
         "notes": [],
         "provisional": false,
         "plateRevision": 29
+      },
+      {
+        "source": 12,
+        "part": 4,
+        "parts": 4,
+        "start": 16,
+        "end": 18,
+        "file": "spreads/ru/water-v34.webp",
+        "title": "Вода для всех",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "Старая женщина с пустым кувшином у храма Тианы",
+          "Девушка помогает ей наполнить кувшин, рядом лежит хлеб"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
       },
       {
         "source": 13,
@@ -1895,6 +1973,32 @@
     ],
     "uk": [
       {
+        "source": 0,
+        "part": 1,
+        "parts": 1,
+        "start": 0,
+        "end": 2,
+        "file": "spreads/uk/prologue-v34.webp",
+        "title": "Пролог. Після Смути",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "Жінка з ключем біля зруйнованого дому після другої Смути",
+          "Мешканці відбудовують місто, тесля лагодить двері"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
+      },
+      {
         "source": 1,
         "part": 1,
         "parts": 3,
@@ -1980,7 +2084,7 @@
       {
         "source": 2,
         "part": 1,
-        "parts": 3,
+        "parts": 4,
         "start": 0,
         "end": 2,
         "file": "spreads/uk/02-v15-wash.webp",
@@ -2006,7 +2110,7 @@
       {
         "source": 2,
         "part": 2,
-        "parts": 3,
+        "parts": 4,
         "start": 2,
         "end": 4,
         "file": "spreads/uk/02-02-v15-wash.webp",
@@ -2035,7 +2139,7 @@
       {
         "source": 2,
         "part": 3,
-        "parts": 3,
+        "parts": 4,
         "start": 4,
         "end": 8,
         "file": "spreads/uk/02-03-lore-polish-v29.webp",
@@ -2056,6 +2160,32 @@
         "notes": [],
         "provisional": false,
         "plateRevision": 29
+      },
+      {
+        "source": 2,
+        "part": 4,
+        "parts": 4,
+        "start": 8,
+        "end": 10,
+        "file": "spreads/uk/decree-v34.webp",
+        "title": "Що взяти із собою",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "Родина збирає речі, залишаючи місце для дерев’яного коника",
+          "Батьки з дитиною залишають місто"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
       },
       {
         "source": 3,
@@ -2710,7 +2840,7 @@
       {
         "source": 12,
         "part": 1,
-        "parts": 3,
+        "parts": 4,
         "start": 0,
         "end": 7,
         "file": "spreads/uk/12-v15-wash.webp",
@@ -2736,7 +2866,7 @@
       {
         "source": 12,
         "part": 2,
-        "parts": 3,
+        "parts": 4,
         "start": 7,
         "end": 14,
         "file": "spreads/uk/12-02-lore-polish-v29.webp",
@@ -2761,7 +2891,7 @@
       {
         "source": 12,
         "part": 3,
-        "parts": 3,
+        "parts": 4,
         "start": 14,
         "end": 16,
         "file": "spreads/uk/12-03-lore-polish-v29.webp",
@@ -2783,6 +2913,32 @@
         "notes": [],
         "provisional": false,
         "plateRevision": 29
+      },
+      {
+        "source": 12,
+        "part": 4,
+        "parts": 4,
+        "start": 16,
+        "end": 18,
+        "file": "spreads/uk/water-v34.webp",
+        "title": "Вода для всіх",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "Стара жінка з порожнім глечиком біля храму Тіани",
+          "Дівчина допомагає їй наповнити глечик, поруч лежить хліб"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
       },
       {
         "source": 13,
@@ -3757,6 +3913,32 @@
     ],
     "en": [
       {
+        "source": 0,
+        "part": 1,
+        "parts": 1,
+        "start": 0,
+        "end": 2,
+        "file": "spreads/en/prologue-v34.webp",
+        "title": "Prologue. After the Smuta",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "A woman with her key outside a ruined home after the Second Smuta",
+          "Citizens rebuilding their city, a carpenter repairing a door"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
+      },
+      {
         "source": 1,
         "part": 1,
         "parts": 3,
@@ -3842,7 +4024,7 @@
       {
         "source": 2,
         "part": 1,
-        "parts": 3,
+        "parts": 4,
         "start": 0,
         "end": 2,
         "file": "spreads/en/02-v15-wash.webp",
@@ -3868,7 +4050,7 @@
       {
         "source": 2,
         "part": 2,
-        "parts": 3,
+        "parts": 4,
         "start": 2,
         "end": 4,
         "file": "spreads/en/02-02-v15-wash.webp",
@@ -3897,7 +4079,7 @@
       {
         "source": 2,
         "part": 3,
-        "parts": 3,
+        "parts": 4,
         "start": 4,
         "end": 8,
         "file": "spreads/en/02-03-lore-polish-v29.webp",
@@ -3918,6 +4100,32 @@
         "notes": [],
         "provisional": false,
         "plateRevision": 29
+      },
+      {
+        "source": 2,
+        "part": 4,
+        "parts": 4,
+        "start": 8,
+        "end": 10,
+        "file": "spreads/en/decree-v34.webp",
+        "title": "What to Carry",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "A family packs its belongings, leaving room for a wooden horse",
+          "Parents and their child leaving the city"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
       },
       {
         "source": 3,
@@ -4573,7 +4781,7 @@
       {
         "source": 12,
         "part": 1,
-        "parts": 3,
+        "parts": 4,
         "start": 0,
         "end": 7,
         "file": "spreads/en/12-v15-wash.webp",
@@ -4599,7 +4807,7 @@
       {
         "source": 12,
         "part": 2,
-        "parts": 3,
+        "parts": 4,
         "start": 7,
         "end": 13,
         "file": "spreads/en/12-02-v15-wash.webp",
@@ -4625,7 +4833,7 @@
       {
         "source": 12,
         "part": 3,
-        "parts": 3,
+        "parts": 4,
         "start": 13,
         "end": 16,
         "file": "spreads/en/12-03-v15-wash.webp",
@@ -4647,6 +4855,32 @@
         "notes": [],
         "provisional": false,
         "plateRevision": 25
+      },
+      {
+        "source": 12,
+        "part": 4,
+        "parts": 4,
+        "start": 16,
+        "end": 18,
+        "file": "spreads/en/water-v34.webp",
+        "title": "Water for Everyone",
+        "focus": [
+          {
+            "x": 0.3352864583333333,
+            "top": 0.1494140625
+          },
+          {
+            "x": 0.6617838541666666,
+            "top": 0.1494140625
+          }
+        ],
+        "artwork": [
+          "An elderly woman with an empty pitcher outside Tiana's temple",
+          "A girl helps to fill her pitcher, with bread on the table"
+        ],
+        "notes": [],
+        "provisional": false,
+        "plateRevision": 34
       },
       {
         "source": 13,
@@ -5620,5 +5854,6 @@
       }
     ]
   },
-  "revision": 33
+  "revision": 34,
+  "prologue": true
 }

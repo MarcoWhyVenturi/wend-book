@@ -3,9 +3,9 @@
 const m=window.WEND_BOOK_PRINT;
 if(!m)return;
 const words={
-ru:{home:"Вэнд",music:"Музыка",effects:"Звук страниц",previous:"Назад",next:"Далее",zoom:"Увеличить",fit:"Общий вид",left:"Левая",right:"Правая",source:"Разворот",part:"часть",missing:"Этот разворот пока не готов",error:"Не удалось открыть разворот",sound:"Не удалось включить звук"},
-uk:{home:"Венд",music:"Музика",effects:"Звук сторінок",previous:"Назад",next:"Далі",zoom:"Збільшити",fit:"Загальний вигляд",left:"Ліва",right:"Права",source:"Розворот",part:"частина",missing:"Цей розворот іще не готовий",error:"Не вдалося відкрити розворот",sound:"Не вдалося ввімкнути звук"},
-en:{home:"Wend",music:"Music",effects:"Page sounds",previous:"Previous",next:"Next",zoom:"Zoom in",fit:"Fit",left:"Left",right:"Right",source:"Spread",part:"part",missing:"This spread is not ready yet",error:"Could not open this spread",sound:"Could not start sound"}
+ru:{home:"Вэнд",music:"Музыка",effects:"Звук страниц",previous:"Назад",next:"Далее",zoom:"Увеличить",fit:"Общий вид",left:"Левая",right:"Правая",source:"Разворот",prologue:"Пролог",part:"часть",missing:"Этот разворот пока не готов",error:"Не удалось открыть разворот",sound:"Не удалось включить звук"},
+uk:{home:"Венд",music:"Музика",effects:"Звук сторінок",previous:"Назад",next:"Далі",zoom:"Збільшити",fit:"Загальний вигляд",left:"Ліва",right:"Права",source:"Розворот",prologue:"Пролог",part:"частина",missing:"Цей розворот іще не готовий",error:"Не вдалося відкрити розворот",sound:"Не вдалося ввімкнути звук"},
+en:{home:"Wend",music:"Music",effects:"Page sounds",previous:"Previous",next:"Next",zoom:"Zoom in",fit:"Fit",left:"Left",right:"Right",source:"Spread",prologue:"Prologue",part:"part",missing:"This spread is not ready yet",error:"Could not open this spread",sound:"Could not start sound"}
 };
 const extra={
 ru:{reading:"Книга на столе",languages:"Язык книги",navigation:"Листание книги",audio:"Настройки звука",volume:"Громкость музыки",audioWait:"Коснись страницы, чтобы включить музыку",loading:"Загружаем разворот…"},
@@ -187,7 +187,7 @@ music.addEventListener("error",()=>{if(!music.dataset.fallback){music.dataset.fa
 const query=(row,l)=>"#/epilogue/"+row.source+"?lang="+l+(row.part>1?"&part="+row.part:"");
 const readRoute=()=>{
  const s=location.hash.slice(1).split("?");
- const source=Number((s[0].match(/^\/epilogue\/(\d+)$/)||[])[1]||1);
+ const source=Number((s[0].match(/^\/epilogue\/(\d+)$/)||[])[1]??(!s[0]&&m.prologue?0:1));
  const q=new URLSearchParams(s[1]||"");
  return {source,part:Math.max(1,Number(q.get("part")||1)),lang:allowed(q.get("lang"))?q.get("lang"):lang};
 };
@@ -267,11 +267,11 @@ function publishSlot(row,newLang,all,i){
    el.setAttribute("aria-disabled",String(!other));el.tabIndex=other?0:-1;
    el.href=other?query(other,lang):query(slot,lang);
  }
- const label=words[lang].source+" "+slot.source+(slot.parts>1?" · "+words[lang].part+" "+slot.part+"/"+slot.parts:"");
+ const label=(slot.source===0?words[lang].prologue:words[lang].source+" "+slot.source)+(slot.parts>1?" · "+words[lang].part+" "+slot.part+"/"+slot.parts:"");
  by("location").textContent=label;
  img.alt=(slot.title?slot.title+". ":"")+label+([...(slot.artwork||[]),...(slot.notes||[])].length?". "+[...(slot.artwork||[]),...(slot.notes||[])].join(". "):"");
  select.replaceChildren(...all.filter((o,j)=>j===0||o.source!==all[j-1].source).map(o=>{
-   const item=document.createElement("option");item.value=query(o,lang);item.textContent=o.source+(o.title?". "+o.title:"");item.selected=o.source===slot.source;return item;
+   const item=document.createElement("option");item.value=query(o,lang);item.textContent=o.source===0?(o.title||words[lang].prologue):o.source+(o.title?". "+o.title:"");item.selected=o.source===slot.source;return item;
  }));
  setAudio();setZoom(zoomed);
 }

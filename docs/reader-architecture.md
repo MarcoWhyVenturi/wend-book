@@ -40,7 +40,7 @@ The animation takes the old and new decoded images and draws a folded paper moti
 
 - **Desktop:** the full illustrated spread, positioned on the desk with persistent controls.
 - **Narrow viewports:** the same high-resolution plate, panned to left or right reading anchors rather than scaled down to a miniature two-page spread. The original plate remains 2880×1920.
-- **Routes:** hash-based source and optional part/locale, e.g. `#/epilogue/4?lang=en`. Different locales can have different subdivision counts; the manifest is authoritative. Pages can be linked directly without a server rewrite.
+- **Routes:** hash-based source and optional part/locale, e.g. `#/epilogue/4?lang=en`. Different locales can have different subdivision counts; the manifest is authoritative. The illustrated prologue uses source 0; existing numbered source/part URLs keep their original artwork. New interludes are appended to sources 2 and 12. Pages can be linked directly without a server rewrite.
 - **State:** language and audio preferences are stored on the device. Navigation, keyboard controls, and focus styles are implemented in the browser.
 - **Assets:** versioned URLs permit browser caching while allowing individual corrected plates to invalidate their own cache entries.
 

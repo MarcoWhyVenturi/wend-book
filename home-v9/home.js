@@ -45,7 +45,7 @@
   $("languages").setAttribute("aria-label",t.languages);$("audio-controls").setAttribute("aria-label",t.audio);volume.setAttribute("aria-label",t.volAlt);
   button.textContent=t.tap;
   document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
-  read.href=readPath+"#/epilogue/1?lang="+lang;
+  read.href=readPath+"#/epilogue/0?lang="+lang;
  }
  function reflect(){
   const blocked=Object.keys(audio).some(k=>settings[k]&&statuses[k]==="blocked");
@@ -76,7 +76,7 @@
   if(e.key===key("musicVolume")&&e.newValue!==null&&Number.isFinite(Number(e.newValue))){audio.music.volume=Math.min(1,Math.max(0,Number(e.newValue)));volume.value=String(Math.round(audio.music.volume*100));}
   if(e.key===key("music")||e.key===key("fx")){const k=e.key===key("fx")?"fire":"music";settings[k]=e.newValue!=="0";if(settings[k])attempt(k);else audio[k].pause();reflect();}
  });
- const legacy=/^#\/epilogue(?:\/(?:[1-9]|1[0-9]|2[0-6]))?(?:\?[^#]*)?$/.test(location.hash);
+ const legacy=/^#\/epilogue(?:\/(?:0|[1-9]|1[0-9]|2[0-6]))?(?:\?[^#]*)?$/.test(location.hash);
  if(legacy){location.replace(new URL(readPath+location.hash.replace(/^#\/epilogue(?=$|\?)/,"#/epilogue/1"),location.href).href);return;}
  labels();reflect();tryAll();
 })();

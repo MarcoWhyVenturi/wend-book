@@ -6,7 +6,7 @@
 
 The reader is a browser-native application: semantic HTML, CSS, modern JavaScript, the Canvas 2D API and versioned WebP artwork. A custom paper-turn renderer, transactional image loading, localized deep links and responsive single-leaf reading form the core experience.
 
-No runtime framework, backend, bundler or client API credentials are needed for this edition. The current reader serves 26 numbered source spreads as 214 localized reading views.
+No runtime framework, backend, bundler or client API credentials are needed for this edition. The current reader serves 26 numbered source spreads, an illustrated prologue and two interludes as 223 localized reading views. The original numbered sources and reading links are unchanged.
 
 ## Source layout
 

@@ -49,6 +49,8 @@ def route_assets(manifest):
     require(type(total) is int and total > 0, "invalid sourceTotal")
     revision = manifest.get("revision")
     require(type(revision) is int and revision > 0, "invalid revision")
+    has_prologue = manifest.get("prologue", False)
+    require(type(has_prologue) is bool, "invalid prologue flag")
     pages = manifest.get("pages")
     require(isinstance(pages, dict) and set(pages) == set(LANGUAGES), "invalid page languages")
     assets = []
@@ -57,9 +59,11 @@ def route_assets(manifest):
         rows = pages[lang]
         require(isinstance(rows, list) and bool(rows), f"{lang}: empty page data")
         expected = []
-        for source in range(1, total + 1):
+        for source in range(0 if has_prologue else 1, total + 1):
             group = [row for row in rows if row.get("source") == source]
             require(bool(group), f"{lang}: absent source {source}")
+            if source == 0:
+                require(len(group) == 1, f"{lang}: prologue must be a single spread")
             for part, row in enumerate(group, 1):
                 label = f"{lang}/{source}.{part}"
                 require(row.get("part") == part and row.get("parts") == len(group),
@@ -167,7 +171,7 @@ def check(reader, jobs):
     coin = re.search(r'url\(["\']?\./(coins-[A-Za-z0-9_.-]+\.png)["\']?\)', css)
     require(coin is not None, "coin overlay reference missing")
     assets.append(("edition-v8/" + coin.group(1), None))
-    if revision >= 34:
+    if manifest.get("shareLandingPages") is True:
         assets.extend((p, None) for p in ("en/index.html", "uk/index.html",
             "share/wend-en-v34.jpg", "share/wend-ru-v34.jpg", "share/wend-uk-v34.jpg"))
     failures = []
