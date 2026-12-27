@@ -2,6 +2,8 @@
 
 **An interactive dark-fantasy illustrated chronicle**, returning to the world first created in 2018. Read in Russian, Ukrainian or English.
 
+**Project co-creators:** [Marco Venturi (Maruco Why)](https://github.com/MarcoWhyVenturi) and [Serhii Slobodyanuk](https://github.com/serdyanuk) (Plutmarc Games). Together they created the original browser RPGs and revived their shared world as this interactive chronicle.
+
 **[Read the book](https://marcowhyventuri.github.io/wend-book/)** · **[Reader engine](edition-v8/reader.js)** · **[Technical architecture](docs/reader-architecture.md)**
 
 The reader is a browser-native application: semantic HTML, CSS, modern JavaScript, the Canvas 2D API and versioned WebP artwork. A custom paper-turn renderer, transactional image loading, localized deep links and responsive single-leaf reading form the core experience.
@@ -58,4 +60,4 @@ The checker compares the JSON and runtime manifests, checks source/part ordering
 
 [Credits and acknowledgements](edition-v8/credits.md)
 
-By **Maruco Why**.
+Original book author: **Marco Venturi (Maruco Why)**. Co-creator of the game universe and project: **Serhii Slobodyanuk**.
